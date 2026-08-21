@@ -265,7 +265,7 @@ static void mlx90393_work_handler(struct k_work *work) {
         } else {
             zmk_hid_release(ZMK_HID_USAGE(HID_USAGE_KEY, HID_USAGE_KEY_KEYBOARD_LEFTSHIFT));
         }
-        zmk_endpoints_send_report(HID_USAGE_KEY);
+        zmk_endpoint_send_report(HID_USAGE_KEY);
 #endif
 
         LOG_INF("Button %s (rel_z_raw=%d, thr=%u, hyst=%u)%s — Shift %s",
